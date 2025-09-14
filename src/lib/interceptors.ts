@@ -2,7 +2,7 @@
 import axios, {AxiosInstance, AxiosRequestConfig, AxiosResponse} from 'axios';
 import { Logger } from './logger';
 import { clearCookie, getCookie, setCookie } from './cookie';
-import { CONSTANTSTRING } from '@/utils/constants';
+import { CONSTANTSTRING } from './constants';
 
 /**
  * function for log responser

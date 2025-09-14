@@ -1,4 +1,6 @@
-import { CONSTANTSTRING } from "@/utils/constants";
+'use client'
+
+import { CONSTANTSTRING } from "@/lib/constants";
 import { clearCookie, getCookie } from "@/lib/cookie";
 import React, {createContext, useEffect, useState, ReactNode} from 'react';
 
@@ -57,7 +59,6 @@ const AuthProvider: React.FC<AuthContextProviderProps> = ({
   useEffect(() => {
     if (typeof window !== 'undefined') {
       getStatusAuth();
-      resetContext();
     }
   }, []);
 

@@ -1,6 +1,6 @@
-## 🚀 Bolierplate Next V2
+## 🚀 Dashboard pokemon API Integration
 
-This is a [Next.js](https://nextjs.org) boilerplate project with typescript for web applications created by [GusnaRWX](https://github.com/GusnaRWX).
+This is a [Next.js](https://nextjs.org) project with typescript for web applications created by [GusnaRWX](https://github.com/GusnaRWX).
 
 ## 📁 Project Structure
 
@@ -17,7 +17,7 @@ src/
 │
 ├── hooks/ # Custom React hooks
 │
-├── lib/ # External libraries and config interceptor
+├── lib/ # External libraries, config interceptor and Helper functions and global function for access everywhere
 │
 ├── providers/ # Context providers (e.g., Auth, Zustand)
 │
@@ -26,8 +26,6 @@ src/
 ├── styles/ # CSS / Tailwind / global styles
 │
 ├── types/ # Shared TypeScript type definitions
-│
-├── utils/ # Helper functions and global function for access everywhere
 ```
 
 ## 🧱 Tech Stack
@@ -43,12 +41,6 @@ src/
 - [React-Hook-Form](https://react-hook-form.com/get-started#Quickstart) - for handle form control
 - [Zod](https://zod.dev/) - for handled validation form
 - [Zustand-lens](https://github.com/dhmk083/dhmk-zustand-lens) - wrapper for Zustand slice
-- [Daisy UI](https://daisyui.com/) - It provides useful component class names
-
-## 📁 Notes
-
-in this project using [Daisy UI](https://daisyui.com/) for tailwind plugin classnames component and UI create by scratch. if you won't using Daisy UI you can uninstall that package and install youre favorite component library for example [shadcn/radix](https://ui.shadcn.com/).
-
 
 
 ## 📦 Installation
